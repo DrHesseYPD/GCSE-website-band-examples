@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pedal Cymru - Band 1 Analysis</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; color: #333; }
+    h1 { color: #b91c1c; }
+    .card { background: #fff5f5; border: 1px solid #fca5a5; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+    .badge { background: #dc2626; color: white; padding: 3px 8px; border-radius: 3px; font-weight: bold; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #fee2e2; }
+  </style>
+</head>
+<body>
+
+  <h1>WJEC GCSE Digital Technology: Band 1 (1–2 Marks) Exemplar Analysis</h1>
+  
+  <div class="card">
+    <h2>Performance Overview</h2>
+    <p><strong>Grade Band:</strong> <span class="badge">Band 1 (1–2 / 10 Marks)</span></p>
+    <p><strong>Demonstrated Skills:</strong> 2 Basic Skills (*), 0 Medium Skills (**), 0 Complex Skills (***)</p>
+    <p><strong>Assessment Summary:</strong> This website represents a minimal / incomplete attempt. It features basic unstyled HTML tags across two incomplete pages. It lacks a CSS stylesheet, has no responsive layout mechanisms (no Flexbox, no Grid), contains no media embeds, and uses raw form fields with no validation or styling.</p>
+  </div>
+
+  <h2>Skill Breakdown</h2>
+  <table>
+    <tr>
+      <th>Skill Category</th>
+      <th>Status</th>
+      <th>Evidence / Missing Elements</th>
+    </tr>
+    <tr>
+      <td><strong>Basic Skills (*)</strong></td>
+      <td>2 / 5 Implemented</td>
+      <td>Basic HTML tags (`<h1>`, `<p>`, `<a>`) used. Missing alt text on images, no external CSS file.</td>
+    </tr>
+    <tr>
+      <td><strong>Medium Skills (**)</strong></td>
+      <td>0 / 5 Implemented</td>
+      <td>No Flexbox navigation, no multi-page consistency, raw unstyled form, fixed-width image (not fluid/responsive), no video embed.</td>
+    </tr>
+    <tr>
+      <td><strong>Complex Skills (***)</strong></td>
+      <td>0 / 5 Implemented</td>
+      <td>No 2D CSS Grid, no CSS animations, no ARIA landmark attributes, no WCAG focus styling.</td>
+    </tr>
+  </table>
+
+  <h2>How to Upgrade from Band 1 to Band 3 / Band 4</h2>
+  <ol>
+    <li><strong>Create an External Stylesheet (`style.css`):</strong> Move inline/head styles into a shared CSS file.</li>
+    <li><strong>Add Flexbox Navigation:</strong> Wrap links in a `<nav class="flex-nav">` with `display: flex`.</li>
+    <li><strong>Make Images Responsive:</strong> Replace `width="300"` with CSS `max-width: 100%; height: auto;` and add descriptive `alt` tags.</li>
+    <li><strong>Add HTML5 Form Attributes:</strong> Change `<input type="text">` to `<input type="email" required>` with an explicit `<label>`.</li>
+    <li><strong>Add a 3rd Page & Video Embed:</strong> Build `contact.html` and embed an YouTube video in an aspect-ratio container.</li>
+  </ol>
+
+  <p><a href="index.html">Return to Band 1 Homepage</a></p>
+
+</body>
+</html>

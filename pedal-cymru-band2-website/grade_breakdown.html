@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedal Cymru - Band 2 Grade Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Pedal Cymru</h1>
+      <p>Promoting Cycling for Health and Active Travel Across Wales</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="safety.html">Cycle Safety</a></li>
+        <li><a href="contact.html">Get Involved</a></li>
+        <li><a href="grade_breakdown.html" class="active">Grade Breakdown</a></li>
+      </ul>
+    </nav>
+
+    <div class="main-content">
+      <h2>Band 2 Exemplar Analysis (3–4 Marks out of 10)</h2>
+      <p>This page explains why this version of the <strong>Pedal Cymru</strong> website achieves a <strong>Band 2 (3–4 Marks)</strong> grade for Task 4(a) under the WJEC GCSE Digital Technology specification, and outlines what is needed to upgrade it to Band 3 or Band 4.</p>
+
+      <!-- Graphical KPI Stat Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-num">6</span>
+          <span class="kpi-label">Total Skills Shown</span>
+          <span class="badge badge-amber">Band 2 Threshold</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num">0 / 3</span>
+          <span class="kpi-label">Complex Skills (***)</span>
+          <span class="badge badge-red">None Included</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num">2 / 3</span>
+          <span class="kpi-label">Medium Skills (**)</span>
+          <span class="badge badge-amber">Below Band 3</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num">3–4</span>
+          <span class="kpi-label">Target Mark Range</span>
+          <span class="badge badge-amber">Pass Level</span>
+        </div>
+      </div>
+
+      <div class="skill-section">
+        <h3 class="section-title">Demonstrated Skills (6 Skills Total)</h3>
+        <div class="card-grid">
+          <div class="card card-basic">
+            <h4>1. Basic HTML Structure (*)</h4>
+            <p>Valid <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code> tags across all 3 pages.</p>
+          </div>
+          <div class="card card-basic">
+            <h4>2. Text Formatting Hierarchy (*)</h4>
+            <p>Structured headings (<code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code>) and body text paragraphs (<code>&lt;p&gt;</code>).</p>
+          </div>
+          <div class="card card-basic">
+            <h4>3. Images with Alt Text (*)</h4>
+            <p>Hero images included with descriptive <code>alt</code> text attributes for accessibility.</p>
+          </div>
+          <div class="card card-basic">
+            <h4>4. Hyperlinks (*)</h4>
+            <p>Internal page navigation links and external links opening in new browser tabs.</p>
+          </div>
+          <div class="card card-medium">
+            <h4>5. Shared External Stylesheet (**)</h4>
+            <p>All 3 pages link to a single <code>style.css</code> file providing consistent colors and fonts.</p>
+          </div>
+          <div class="card card-medium">
+            <h4>6. Responsive Fluid Images (**)</h4>
+            <p>CSS rule <code>.responsive-img { max-width: 100%; height: auto; }</code> ensures images scale cleanly.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-section">
+        <h3 class="section-title">Missing Features Required for Higher Bands</h3>
+        <div class="card-grid">
+          <div class="card card-missing">
+            <h4>Flexbox Component Layout (**)</h4>
+            <p><strong>Current Code:</strong> Uses plain <code>display: inline</code> list links.<br><strong>Upgrade:</strong> Apply <code>display: flex; justify-content: space-around;</code> to <code>nav</code>.</p>
+          </div>
+          <div class="card card-missing">
+            <h4>HTML5 Native Form Controls (**)</h4>
+            <p><strong>Current Code:</strong> Uses plain <code>&lt;input type="text"&gt;</code> without validation.<br><strong>Upgrade:</strong> Change to <code>&lt;input type="email" required&gt;</code> with <code>&lt;label&gt;</code> tags.</p>
+          </div>
+          <div class="card card-missing">
+            <h4>Embedded YouTube Video Wrappers (**)</h4>
+            <p><strong>Current Code:</strong> No video embeds included on the pages.<br><strong>Upgrade:</strong> Add a responsive <code>&lt;iframe&gt;</code> inside a <code>.video-container</code> wrapper.</p>
+          </div>
+          <div class="card card-missing">
+            <h4>2D CSS Grid Layout (***)</h4>
+            <p><strong>Current Code:</strong> Basic single-column block layout.<br><strong>Upgrade:</strong> Add <code>display: grid</code> with <code>grid-template-areas</code> in <code>style.css</code>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-section">
+        <h3 class="section-title">Upgrade Roadmap: Band 2 to Band 4 (No JavaScript)</h3>
+        <table class="roadmap-table">
+          <thead>
+            <tr>
+              <th>Band</th>
+              <th>Required Skill Quota</th>
+              <th>How to Achieve in 3.5 Hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Band 2 (3–4 Marks)</strong></td>
+              <td>At least 6 skills overall (0 Complex, 2 Medium, 4 Basic)</td>
+              <td>Current state: Basic 3-page site with simple CSS and image scaling.</td>
+            </tr>
+            <tr>
+              <td><strong>Band 3 (5–6 Marks)</strong></td>
+              <td>At least 10 skills overall (0 Complex, 5 Medium, 5 Basic)</td>
+              <td>Add Flexbox nav bar, HTML5 form validation (<code>type="email" required</code>), explicit <code>&lt;label&gt;</code> tags, and responsive YouTube video iframe wrappers.</td>
+            </tr>
+            <tr>
+              <td><strong>Band 4 (7–8 Marks)</strong></td>
+              <td>At least 14 skills overall (4 Complex, 5 Medium, 5 Basic)</td>
+              <td>Add 2D CSS Grid (<code>grid-template-areas</code>), CSS <code>@keyframes</code> title animations, ARIA landmark roles, and WCAG focus styles to <code>style.css</code>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>&copy; 2027 Pedal Cymru. All rights reserved.</p>
+      <p><a href="https://www.wjec.co.uk" target="_blank">Visit Official WJEC Website</a></p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pedal Cymru - WJEC GCSE Digital Technology Unit 2 Task 4(a) Web Development Exemplar Hub (Band 1 to Band 5).">
+  <title>Pedal Cymru - WJEC GCSE Exemplar Hub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    body {
+      background-color: #f2f7f4;
+      color: #111827;
+      line-height: 1.6;
+      padding: 20px 10px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .site-header {
+      background-color: #1b4332;
+      color: #ffffff;
+      padding: 30px 20px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+    }
+
+    .site-header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .site-header p {
+      font-size: 1.1rem;
+      color: #74c69d;
+      font-weight: 500;
+    }
+
+    .intro-card {
+      background-color: #ffffff;
+      border-left: 5px solid #2d6a4f;
+      padding: 20px 25px;
+      border-radius: 6px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .intro-card h2 {
+      color: #1b4332;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .intro-card p {
+      color: #374151;
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+
+    .intro-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      color: #1b4332;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #cbd5e1;
+      padding-bottom: 8px;
+    }
+
+    .grid-hub {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 35px;
+    }
+
+    .band-card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .band-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    }
+
+    .band-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 6px;
+    }
+
+    .card-band1::before { background-color: #ef4444; }
+    .card-band2::before { background-color: #f97316; }
+    .card-band3::before { background-color: #eab308; }
+    .card-band4::before { background-color: #10b981; }
+    .card-band5::before { background-color: #2563eb; }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .card-header h3 {
+      font-size: 1.25rem;
+      color: #1b4332;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      border-radius: 12px;
+      color: #ffffff;
+    }
+
+    .badge-b1 { background-color: #ef4444; }
+    .badge-b2 { background-color: #f97316; }
+    .badge-b3 { background-color: #ca8a04; }
+    .badge-b4 { background-color: #10b981; }
+    .badge-b5 { background-color: #2563eb; }
+
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      background-color: #f1f5f9;
+      color: #475569;
+      font-size: 0.75rem;
+      font-weight: bold;
+      padding: 3px 8px;
+      border-radius: 4px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .pill-js {
+      background-color: #fef3c7;
+      color: #92400e;
+      border-color: #fde68a;
+    }
+
+    .pill-nojs {
+      background-color: #e0f2fe;
+      color: #0369a1;
+      border-color: #bae6fd;
+    }
+
+    .card-description {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 15px;
+    }
+
+    .feature-list {
+      list-style: none;
+      font-size: 0.85rem;
+      color: #374151;
+      margin-bottom: 20px;
+    }
+
+    .feature-list li {
+      margin-bottom: 6px;
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .feature-list li::before {
+      content: "•";
+      color: #2d6a4f;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    .btn-launch {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background-color: #1b4332;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .btn-launch:hover, .btn-launch:focus {
+      background-color: #2d6a4f;
+      outline: 2px solid #d97706;
+    }
+
+    /* Comparison Table Section */
+    .table-section {
+      background-color: #ffffff;
+      padding: 25px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      margin-bottom: 35px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.88rem;
+    }
+
+    .comparison-table th, .comparison-table td {
+      padding: 10px 12px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+    }
+
+    .comparison-table th {
+      background-color: #1b4332;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    .comparison-table tr:nth-child(even) {
+      background-color: #f8faf9;
+    }
+
+    .site-footer {
+      background-color: #111827;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+    }
+
+    .site-footer a {
+      color: #74c69d;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .grid-hub {
+        grid-template-columns: 1fr;
+      }
+      .comparison-table {
+        font-size: 0.78rem;
+      }
+      .comparison-table th, .comparison-table td {
+        padding: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="site-header" role="banner">
+      <h1>Pedal Cymru Exemplar Hub</h1>
+      <p>WJEC GCSE Digital Technology — Unit 2 Task 4(a) Web Development Exemplars</p>
+    </header>
+
+    <div class="intro-card" role="region" aria-label="Teacher Guidance Notice">
+      <h2>Welcome Teachers & Candidates</h2>
+      <p>This repository hub hosts five standardized practice web development exemplars for the <strong>Pedal Cymru</strong> client brief (Promoting Cycling for Health, Active Travel & Wellbeing across Wales). Each subfolder represents a distinct mark band under the official <strong>WJEC GCSE Digital Technology Unit 2 Task 4(a)</strong> criteria.</p>
+      <p>Use these exemplars for classroom code reviews, student peer-marking exercises, and grade boundary targeting during your 3.5-hour website build preparation.</p>
+    </div>
+
+    <h2 class="section-title">Explore Mark Band Exemplars</h2>
+
+    <div class="grid-hub">
+
+      <!-- BAND 1 CARD -->
+      <div class="band-card card-band1">
+        <div>
+          <div class="card-header">
+            <h3>Band 1 Exemplar</h3>
+            <span class="badge badge-b1">1–2 Marks</span>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">2 Basic (*) Skills</span>
+            <span class="pill pill-nojs">Pure HTML (No CSS/JS)</span>
+          </div>
+          <p class="card-description">Represents an incomplete submission failing to meet minimum skill quotas.</p>
+          <ul class="feature-list">
+            <li>Raw unstyled HTML (No <code>style.css</code>)</li>
+            <li>Unstyled bulleted list navigation</li>
+            <li>Incomplete structure (2 pages only)</li>
+            <li>Fixed-width image tags (No scaling)</li>
+            <li>Unvalidated plain text form controls</li>
+          </ul>
+        </div>
+        <a href="pedal-cymru-band1-website/index.html" class="btn-launch">Launch Band 1 Site &rarr;</a>
+      </div>
+
+      <!-- BAND 2 CARD -->
+      <div class="band-card card-band2">
+        <div>
+          <div class="card-header">
+            <h3>Band 2 Exemplar</h3>
+            <span class="badge badge-b2">3–4 Marks</span>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">6 Skills Total</span>
+            <span class="pill">4 Basic | 2 Medium</span>
+            <span class="pill pill-nojs">No JS</span>
+          </div>
+          <p class="card-description">Hits the 6-skill minimum pass threshold using basic HTML and CSS.</p>
+          <ul class="feature-list">
+            <li>Basic shared stylesheet (<code>style.css</code>)</li>
+            <li>List-based inline navigation bar</li>
+            <li>Fluid image scaling (<code>max-width: 100%</code>)</li>
+            <li>3 connected HTML pages</li>
+            <li>Unvalidated form without labels</li>
+          </ul>
+        </div>
+        <a href="pedal-cymru-band2-website/index.html" class="btn-launch">Launch Band 2 Site &rarr;</a>
+      </div>
+
+      <!-- BAND 3 CARD -->
+      <div class="band-card card-band3">
+        <div>
+          <div class="card-header">
+            <h3>Band 3 Exemplar</h3>
+            <span class="badge badge-b3">5–6 Marks</span>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">10 Skills Total</span>
+            <span class="pill">5 Basic | 5 Medium</span>
+            <span class="pill pill-nojs">100% Pure HTML/CSS</span>
+          </div>
+          <p class="card-description">Solid pass achieving 10 skills with zero JavaScript within ~1.5–2 hours.</p>
+          <ul class="feature-list">
+            <li>Flexbox component navigation bar</li>
+            <li>HTML5 native form validation (<code>type="email" required</code>)</li>
+            <li>Responsive 16:9 YouTube video wrappers</li>
+            <li>Consistent multi-page layout styling</li>
+            <li>Includes grade breakdown roadmap page</li>
+          </ul>
+        </div>
+        <a href="pedal-cymru-band3-website/index.html" class="btn-launch">Launch Band 3 Site &rarr;</a>
+      </div>
+
+      <!-- BAND 4 CARD -->
+      <div class="band-card card-band4">
+        <div>
+          <div class="card-header">
+            <h3>Band 4 Exemplar</h3>
+            <span class="badge badge-b4">7–8 Marks</span>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">14 Skills Total</span>
+            <span class="pill">4 Complex (***) Skills</span>
+            <span class="pill pill-nojs">100% Pure HTML/CSS</span>
+          </div>
+          <p class="card-description">High-achieving site hitting 4 Complex skills using pure CSS in ~2.5–3 hours.</p>
+          <ul class="feature-list">
+            <li>2D CSS Grid macro layout (<code>grid-template-areas</code>)</li>
+            <li>CSS <code>@keyframes</code> title entrance animations</li>
+            <li>ARIA landmark roles (<code>role="banner"</code>, <code>role="main"</code>)</li>
+            <li>WCAG 7:1 contrast & gold focus rings</li>
+            <li>HTML5 native browser form validation</li>
+          </ul>
+        </div>
+        <a href="pedal-cymru-band4-website/index.html" class="btn-launch">Launch Band 4 Site &rarr;</a>
+      </div>
+
+      <!-- BAND 5 CARD -->
+      <div class="band-card card-band5">
+        <div>
+          <div class="card-header">
+            <h3>Band 5 Exemplar</h3>
+            <span class="badge badge-b5">9–10 Marks</span>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">16 Skills Total</span>
+            <span class="pill">6 Complex (***) Skills</span>
+            <span class="pill pill-js">Includes JS</span>
+          </div>
+          <p class="card-description">Top band exemplar exceeding all Appendix A quotas and skill requirements.</p>
+          <ul class="feature-list">
+            <li>Full 2D CSS Grid macro architecture</li>
+            <li>Custom JavaScript Regex email validation</li>
+            <li>ARIA landmark roles and dynamic live alert regions</li>
+            <li>Local disk protocol (<code>file://</code>) error interceptor</li>
+            <li>Complete compliance matrix page</li>
+          </ul>
+        </div>
+        <a href="pedal-cymru-band5-website/index.html" class="btn-launch">Launch Band 5 Site &rarr;</a>
+      </div>
+
+    </div>
+
+    <!-- COMPARISON TABLE SECTION -->
+    <div class="table-section" role="region" aria-label="Mark Band Technical Matrix">
+      <h2 class="section-title">Technical Comparison Matrix</h2>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Mark Band</th>
+            <th>Marks</th>
+            <th>Skill Count</th>
+            <th>Layout Engine</th>
+            <th>Form Validation</th>
+            <th>JavaScript Used?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Band 1</strong></td>
+            <td>1–2 / 10</td>
+            <td>2 Basic (*)</td>
+            <td>Raw Block (No CSS)</td>
+            <td>None</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td><strong>Band 2</strong></td>
+            <td>3–4 / 10</td>
+            <td>6 (4 Basic, 2 Medium)</td>
+            <td>Basic CSS / List Nav</td>
+            <td>None (Plain inputs)</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td><strong>Band 3</strong></td>
+            <td>5–6 / 10</td>
+            <td>10 (5 Basic, 5 Medium)</td>
+            <td>1D Flexbox Nav</td>
+            <td>HTML5 Native (<code>required</code>)</td>
+            <td>No (100% HTML/CSS)</td>
+          </tr>
+          <tr>
+            <td><strong>Band 4</strong></td>
+            <td>7–8 / 10</td>
+            <td>14 (5 Basic, 5 Med, 4 Complex)</td>
+            <td>2D CSS Grid (<code>areas</code>)</td>
+            <td>HTML5 Native (<code>type="email"</code>)</td>
+            <td>No (100% HTML/CSS)</td>
+          </tr>
+          <tr>
+            <td><strong>Band 5</strong></td>
+            <td>9–10 / 10</td>
+            <td>16 (5 Basic, 5 Med, 6 Complex)</td>
+            <td>2D CSS Grid + Animations</td>
+            <td>JS Regex Validation</td>
+            <td>Yes (Regex & Fallbacks)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>&copy; 2027 Pedal Cymru Educational Exemplar Hub. Designed for WJEC GCSE Digital Technology Unit 2 NEA Assessment.</p>
+      <p><a href="https://www.wjec.co.uk" target="_blank" rel="noopener">Visit Official WJEC Qualifications Portal</a></p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

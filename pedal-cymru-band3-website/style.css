@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f2f7f4;
+  color: #111827;
+  line-height: 1.6;
+}
+
+/* --- HEADER & NAV --- */
+.site-header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 25px;
+  text-align: center;
+  max-width: 1100px;
+  margin: 20px auto 0 auto;
+  border-radius: 4px 4px 0 0;
+}
+
+.flex-nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #2d6a4f;
+  max-width: 1100px;
+  margin: 0 auto 20px auto;
+  border-radius: 0 0 4px 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.flex-nav a {
+  color: #ffffff !important;
+  padding: 14px 18px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  display: block;
+  text-align: center;
+  flex: 1;
+}
+
+.flex-nav a:hover {
+  background-color: #1b4332;
+}
+
+.flex-nav a.active {
+  background-color: #143628;
+  border-bottom: 4px solid #d97706;
+}
+
+/* --- 1D FLEXBOX LAYOUT CONTAINER (BAND 3 MEDIUM SKILL) --- */
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto 30px auto;
+  padding: 0 10px;
+}
+
+.main-content {
+  flex: 3;
+  min-width: 300px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 4px;
+  border: 1px solid #d1e2d8;
+}
+
+.sidebar {
+  flex: 1;
+  min-width: 250px;
+  background-color: #e8f2ec;
+  padding: 20px;
+  border-radius: 4px;
+  border: 1px solid #c2dccb;
+}
+
+.full-width-container {
+  max-width: 1100px;
+  margin: 0 auto 30px auto;
+  padding: 0 10px;
+}
+
+.main-content-full {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 4px;
+  border: 1px solid #d1e2d8;
+}
+
+/* --- CONTENT ELEMENTS --- */
+h2 { color: #1b4332; margin-bottom: 15px; }
+h3 { color: #2d6a4f; margin: 20px 0 10px 0; }
+p  { margin-bottom: 12px; }
+
+.responsive-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin: 15px 0;
+  display: block;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  margin: 15px 0;
+  background-color: #000;
+  border-radius: 4px;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%; border: 0;
+}
+
+.game-promo-card, .contact-info-card, .newsletter-section {
+  background-color: #ffffff;
+  padding: 18px;
+  border-radius: 4px;
+  border-left: 4px solid #2d6a4f;
+  margin-bottom: 15px;
+}
+
+.game-download-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: #d97706;
+  color: #ffffff;
+  padding: 12px;
+  margin-top: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.game-download-btn:hover { background-color: #b45309; }
+
+label { display: block; font-weight: bold; margin-bottom: 5px; font-size: 0.9em; }
+input[type="email"] { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #94a3b8; border-radius: 4px; }
+button[type="submit"] { width: 100%; background-color: #2d6a4f; color: #ffffff; padding: 10px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; }
+button[type="submit"]:hover { background-color: #1b4332; }
+
+.site-footer {
+  background-color: #111827;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9em;
+  max-width: 1100px;
+  margin: 0 auto 20px auto;
+  border-radius: 4px;
+}
+
+.site-footer a { color: #74c69d; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+
+/* --- BREAKDOWN PAGE GRAPHICAL STYLES --- */
+.compliance-section-title {
+  font-size: 1.25rem;
+  color: #1b4332;
+  margin: 35px 0 15px 0;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.stat-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin: 20px 0 30px 0;
+}
+
+.stat-card {
+  background-color: #f8faf9;
+  border: 1px solid #c2dccb;
+  border-top: 4px solid #1b4332;
+  padding: 18px 12px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.stat-number { display: block; font-size: 1.8rem; font-weight: bold; color: #1b4332; }
+.stat-label  { display: block; font-size: 0.8rem; color: #4b5563; margin-bottom: 8px; }
+
+.status-badge { display: inline-block; padding: 4px 10px; font-size: 0.75rem; font-weight: bold; border-radius: 12px; color: #ffffff; }
+.badge-neutral { background-color: #6b7280; }
+.badge-passed  { background-color: #2d6a4f; }
+.badge-gold    { background-color: #d97706; }
+
+.meter-group { margin-bottom: 18px; }
+.meter-label { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 6px; color: #1b4332; }
+.progress-bar-bg { background-color: #e2e8f0; border-radius: 10px; height: 22px; overflow: hidden; }
+.progress-bar-fill { height: 100%; color: white; font-size: 0.75rem; font-weight: bold; text-align: center; line-height: 22px; }
+.fill-passed   { background: linear-gradient(90deg, #1b4332, #2d6a4f); }
+
+.skill-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin: 15px 0 30px 0;
+}
+
+.skill-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.medium-card { border-left: 4px solid #2d6a4f; }
+.basic-card  { border-left: 4px solid #6b7280; }
+
+.skill-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.skill-card-header h4 { font-size: 0.95rem; color: #1b4332; }
+
+.status-tag { font-size: 0.7rem; font-weight: bold; padding: 3px 8px; border-radius: 4px; color: white; white-space: nowrap; }
+.tag-complex { background-color: #2563eb; }
+.tag-medium  { background-color: #2d6a4f; }
+.tag-basic   { background-color: #6b7280; }
+
+.compliance-table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 0.9rem; }
+.compliance-table th, .compliance-table td { padding: 12px; border: 1px solid #cbd5e1; text-align: left; }
+.compliance-table th { background-color: #1b4332; color: white; }
+.compliance-table tr:nth-child(even) { background-color: #f8faf9; }
+
+@media (max-width: 768px) {
+  .flex-nav { flex-direction: column; }
+  .content-wrapper { flex-direction: column; }
+  .stat-card-grid { grid-template-columns: 1fr 1fr; }
+  .skill-card-grid { grid-template-columns: 1fr; }
+}
+
+figcaption {
+  font-size: 85%;       /* Makes text a percentage smaller than the default */
+  font-style: italic;   /* Makes the text italic */
+  color: #666666;       /* Gives the text a standard grey colour */
+  margin: -15px 0 20px;
+}

@@ -1,0 +1,216 @@
+/* Pedal Cymru - Band 2 Basic Stylesheet */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f7f5;
+  color: #222222;
+  line-height: 1.5;
+  padding: 15px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #cccccc;
+}
+
+header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Basic List Navigation - Not Flexbox */
+nav {
+  background-color: #2d6a4f;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+nav ul li a.active {
+  color: #ffcc00;
+}
+
+.main-content {
+  margin-bottom: 20px;
+}
+
+.main-content h2 {
+  color: #1b4332;
+  margin-bottom: 10px;
+}
+
+.main-content p {
+  margin-bottom: 12px;
+}
+
+/* Responsive Image Scaling (Medium Skill) */
+.responsive-img {
+  max-width: 100%;
+  height: auto;
+  margin: 15px 0;
+  display: block;
+}
+
+.sidebar-box {
+  background-color: #e8f2ec;
+  padding: 15px;
+  border: 1px solid #b8d8c4;
+  margin-top: 20px;
+}
+
+.sidebar-box h3 {
+  color: #1b4332;
+  margin-bottom: 8px;
+}
+
+/* Basic Form Styles - No validation feedback states */
+form {
+  margin-top: 10px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #888888;
+}
+
+input[type="submit"], button {
+  background-color: #2d6a4f;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #222222;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+  font-size: 0.85em;
+}
+
+footer a {
+  color: #a3e635;
+}
+
+/* === GRAPHICAL GRADE BREAKDOWN STYLES === */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.kpi-card {
+  background-color: #f8faf9;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #d97706;
+  padding: 15px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.kpi-num {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #d97706;
+  display: block;
+}
+
+.kpi-label {
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 10px;
+  color: white;
+  margin-top: 5px;
+}
+
+.badge-amber { background-color: #d97706; }
+.badge-red   { background-color: #dc2626; }
+.badge-green { background-color: #16a34a; }
+
+.skill-section {
+  margin: 30px 0;
+}
+
+.section-title {
+  color: #1b4332;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.card-basic { border-left: 4px solid #6b7280; }
+.card-medium { border-left: 4px solid #16a34a; }
+.card-missing { border-left: 4px solid #dc2626; background: #fef2f2; }
+
+.roadmap-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.roadmap-table th, .roadmap-table td {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.roadmap-table th {
+  background-color: #1b4332;
+  color: white;
+}
