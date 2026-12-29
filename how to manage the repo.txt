@@ -15,6 +15,6 @@ Steps to change webpage
    > git commit -m "<commit message here>"
 
 4. push the commit to the remote github repo
-   > git push origin branch
+   > git push origin main
    
  
